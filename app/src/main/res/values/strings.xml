@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">LogApp</string>
+    <string name="calculate">Calculate</string>
+    <string name="width">Width</string>
+    <string name="hieght">Hieght</string>
+    <string name="radius">Radius</string>
+    <string name="width_">Width</string>
+    <string name="hieght_">Hieght</string>
+
+    <string-array name="shapes">
+        <item>Rectangle</item>
+        <item>Circle</item>
+        <item>Triangle</item>
+    </string-array>
+</resources>
