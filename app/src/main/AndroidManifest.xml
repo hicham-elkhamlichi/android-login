@@ -11,12 +11,17 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.LogApp">
+
         <activity
-            android:name=".FSDM"
+            android:name=".ListeViewDrink"
             android:exported="false" />
         <activity
-            android:name=".Tp_1"
+            android:name=".Fsdm_create"
+            android:exported="true"/>
+        <activity
+            android:name=".FSDM"
             android:exported="true">
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -24,11 +29,14 @@
             </intent-filter>
         </activity>
         <activity
+            android:name=".Tp_1"
+            android:exported="true"/>
+        <activity
             android:name=".TestLifeActivity"
-            android:exported="false"/>
+            android:exported="false" />
         <activity
             android:name=".Areas"
-            android:exported="true"/>
+            android:exported="true" />
         <activity
             android:name=".Calculate"
             android:exported="false" />

@@ -12,4 +12,12 @@
         <item>Circle</item>
         <item>Triangle</item>
     </string-array>
+
+    <string name="profile_logo">Profile logo</string>
+
+    <string-array name="options">
+        <item>Drinks</item>
+        <item>Food</item>
+        <item>Stores</item>
+    </string-array>
 </resources>
